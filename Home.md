@@ -41,3 +41,40 @@ P.S: 這邊只會顯示當天三個時段是否開放，是否已被預約需要
 			"end": "2020-04-29T08:40:00.000Z",
 			"available": false
 }`
+
+## 2. 列出目前下午預約系統的預約狀態: https://aucal.pdis.nat.gov.tw/getReserve
+`
+"referenceNumber": "5e5f20357cdab700244858",
+		"startDate": "2020-06-10T06:00:00+0000",
+		"endDate": "2020-06-10T06:40:00+0000",
+		"resourceName": "唐鳳都在這",
+		"title": "XXXX 預約",
+		"description": "des",
+		"requiresApproval": false,
+		"isRecurring": false,
+		"scheduleId": "14",
+		"userId": "505",
+		"resourceId": "65",
+		"duration": "40 minutes",
+		"bufferTime": "",
+		"bufferedStartDate": "2020-06-10T06:00:00+0000",
+		"bufferedEndDate": "2020-06-10T06:40:00+0000",
+		"statusId": "1",
+		"participants": [],
+		"invitees": [],
+		"links": [{
+			"href": "http://booked.pdis.nat.gov.tw/Web/Services/Resources/65",
+			"title": "get_resource"
+		}, {
+			"href": "http://booked.pdis.nat.gov.tw/Web/Services/Reservations/5e5f20357cdab700244858",
+			"title": "get_reservation"
+		}, {
+			"href": "http://booked.pdis.nat.gov.tw/Web/Services/Users/505",
+			"title": "get_user"
+		}, {
+			"href": "http://booked.pdis.nat.gov.tw/Web/Services/Schedules/14",
+			"title": "get_schedule"
+		}],
+		"message": null,
+		"particpants": []
+`
