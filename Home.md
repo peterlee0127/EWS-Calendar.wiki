@@ -7,7 +7,7 @@
 
 # API
 
-## 1. 列出au每週三早上與下午開放預約的時段: https://aucal.pdis.nat.gov.tw/auCal
+## 1. 列出au每週三早上與下午開放預約的時段: GET https://aucal.pdis.nat.gov.tw/auCal
 
 ### 1.1 上午Office Hour開放時段，UTC+0時間，只會顯示au早上會到空總的時間，不顯示的話，就是當日有其他行程。
 
@@ -42,7 +42,10 @@ P.S: 這邊只會顯示當天三個時段是否開放，是否已被預約需要
 			"available": false
 }`
 
-## 2. 列出目前下午預約系統的預約狀態: https://aucal.pdis.nat.gov.tw/getReserve
+## 2. 列出目前下午預約系統的預約狀態: GET https://aucal.pdis.nat.gov.tw/getReserve
+
+### 2.1 此API會即時的去抓取預約系統的預約資料，即時更新，因此會需要等待時間。
+
 `
 "referenceNumber": "5e5f20357cdab700244858",
 		"startDate": "2020-06-10T06:00:00+0000",
@@ -78,3 +81,5 @@ P.S: 這邊只會顯示當天三個時段是否開放，是否已被預約需要
 		"message": null,
 		"particpants": []
 `
+
+## 3. 預約au下午的行程API，只會寫到預約系統中: POST https://aucal.pdis.nat.gov.tw/reserve
