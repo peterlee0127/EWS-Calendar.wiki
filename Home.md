@@ -7,3 +7,35 @@
 # API
 
 1. https://aucal.pdis.nat.gov.tw/auCal
+列出au每週三早上與下午開放預約的時段
+上午Office Hour開放時段，
+`
+{
+		"Subject": "Office Hour",
+		"start": "2020-12-02T01:00:00Z",
+		"end": "2020-12-02T06:00:00Z",
+		"holiday": false
+	}
+
+`
+
+`
+
+下午預約時段
+{
+		"name": "[au] 空總 Office Hour-booking",
+		"slots": [{
+			"start": "2020-04-29T06:00:00.000Z",
+			"end": "2020-04-29T06:40:00.000Z",
+			"available": true
+		}, {
+			"start": "2020-04-29T07:00:00.000Z",
+			"end": "2020-04-29T07:40:00.000Z",
+			"available": true
+		}, {
+			"start": "2020-04-29T08:00:00.000Z",
+			"end": "2020-04-29T08:40:00.000Z",
+			"available": false
+		}
+
+`
