@@ -9,7 +9,8 @@
 1. https://aucal.pdis.nat.gov.tw/auCal
 列出au每週三早上與下午開放預約的時段
 
-上午Office Hour開放時段，UTC+0時間，只會顯示au早上會到空總的時間，不顯示的話，就是當日有其他行程
+上午Office Hour開放時段，UTC+0時間，只會顯示au早上會到空總的時間，不顯示的話，就是當日有其他行程。
+判斷週三行事曆有”[au] 空總 Office Hour-booking”，並使用此事件的時間。
 
 `{
 		"Subject": "Office Hour",
@@ -18,8 +19,11 @@
 		"holiday": false
 }`
 
-`# 下午預約時段
-{
+下午預約時段[au] 空總 Office Hour-booking，只會顯示au下午有開放預約的時間UTC+0。
+目前產生2:00PM~4:00PM，每40min為一個時段，2:00PM, 3:00PM, 4:00PM共三個時段，顯示每個時段是否開放。
+P.S: 這邊只會顯示當天三個時段是否開放，是否已被預約需要額外參照預約系統。
+
+`{
 		"name": "[au] 空總 Office Hour-booking",
 		"slots": [{
 			"start": "2020-04-29T06:00:00.000Z",
@@ -33,6 +37,4 @@
 			"start": "2020-04-29T08:00:00.000Z",
 			"end": "2020-04-29T08:40:00.000Z",
 			"available": false
-		}
-
-`
+}`
