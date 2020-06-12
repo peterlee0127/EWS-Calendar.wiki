@@ -97,3 +97,12 @@ P.S: 這邊只會顯示當天三個時段是否開放，是否已被預約需要
 2020.06.12
 
 1. 如果事件是早上09:00，改為顯示10:00
+2. 移動CDN script到github專案中，直接用GitHub pages hosting.
+
+
+# pwa_silofficehour
+
+2020.06.12
+
+1. 如果事件是早上09:00，改為顯示10:00
+2. 移動CDN script到github專案中，直接用GitHub pages hosting.
