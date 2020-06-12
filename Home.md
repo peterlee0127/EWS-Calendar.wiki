@@ -83,3 +83,17 @@ P.S: 這邊只會顯示當天三個時段是否開放，是否已被預約需要
 `
 
 ## 3. 預約au下午的行程API，只會寫到預約系統中: POST https://aucal.pdis.nat.gov.tw/reserve
+
+
+# Booking.AU
+
+2020.06.12
+
+1. 加入"*為讓更多朋友都有機會前來，每一人/單位同日預約以<font color='red'>一時段</font>為限。<br>*如有預約相關問題，請來信至 <a href='mailto:hello@pdis.tw'>hello@pdis.tw</a>"
+
+
+# socialinnovationlab-calendar
+
+2020.06.12
+
+1. 如果事件是早上09:00，改為顯示10:00
